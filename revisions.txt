@@ -1,1 +1,1 @@
-4.0.0: Self-healing LCB feed hold handshake, startup brake output on GPIO 15 (LOW for 5 s on power-up, then HIGH), and jog soft-limit clamping enabled by default ($40=1).
+4.1.0: Safety door laser interlock (opening the door mid-job drops MCB_EN on pin 22 so the LCB stops the cut; the LCB START pulse can no longer resume from the door state), and the LCB WAIT validation now resets on every soft reset so a STOP or RESET no longer leaves LaserControl unable to reconnect.
